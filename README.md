@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>shop-zone.com</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-</head>
+<!-- </head>
 <body>
     <style>
         *{
@@ -13,7 +13,7 @@
     padding: 0;
     font-family: Arial, Helvetica, sans-serif;
     border: border-box;
-    scroll-behavior: smooth;
+    scroll-behavior: smooth; -->
 }
 .navbar{
     height: 80px;
@@ -23,7 +23,7 @@ align-items: center;
 background: linear-gradient(135deg, #232f3e 0%, #37475a 100%);
 position: sticky;
 top: 0;
-}
+<!-- }
 .nav-logo{
    height: 50px;
     width: 100px;
@@ -34,7 +34,7 @@ top: 0;
     height: 50px;
     width: 50px;
     margin: 0px 0px 0px 50px;
-    background-color: #FFA725;
+    background-color: #FFA725; -->
     border-radius: 8px;
     display: flex;
     align-items: center;

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amazon.com</title>
+    <title>shop-zone.com</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
@@ -175,73 +175,6 @@ a{
     margin-left: 20px;
 }
 
-    .slider {
-      position: relative;
-      height: 610px;
-      overflow: hidden;
-      border-radius: 15px;
-      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
-    }
-
-    .slides {
-      display: flex;
-      width: 100%;
-      height: 100%;
-      border-radius:none;
-      transition: transform 0.6s ease-in-out;
-    }
-
-    .slides img {
-      width: 100%;
-      flex-shrink: 0;
-      object-fit: cover;
-    }
-
-    /* Buttons */
-    .btn {
-      position: absolute;
-      top: 50%;
-      /* transform: translateY(-50%); */
-      background: rgba(0,0,0,0.6);
-      color: #fff;
-      border: none;
-      font-size: 2rem;
-      cursor: pointer;
-      border-radius: 50%;
-      height: 50px;
-      width: 50px;
-    
-    
-    }
-
-    .btn:hover { background: rgba(255,255,255,0.3); }
-
-    .prev { left: 10px; 
-    padding-left: 11px}
-     .next { right: 10px;
-     padding-left: 15px}
-
-    /* Dots */
-    .dots {
-      position: absolute;
-      bottom: 15px;
-      left: 50%;
-      transform: translateX(-50%);
-      display: flex;
-      gap: 8px;
-    }
-
-    .dots button {
-      width: 12px;
-      height: 12px;
-      border-radius: 50%;
-      border: none;
-      background: rgba(255,255,255,0.5);
-      cursor: pointer;
-    }
-
-    .dots button.active { background: #fff; }
-
 .panel-all{
     font-size: 14px;
     font-weight: 700;
@@ -334,6 +267,74 @@ button:hover{
     background-color:rgb(32, 223, 223);
     margin-top: 10px;
 }
+
+    .slider {
+      position: relative;
+      height: 610px;
+      overflow: hidden;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    }
+
+    .slides {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      border-radius:none;
+      transition: transform 0.6s ease-in-out;
+    }
+
+    .slides img {
+      width: 100%;
+      flex-shrink: 0;
+      object-fit: cover;
+    }
+
+    /* Buttons */
+    .btn {
+      position: absolute;
+      top: 50%;
+      /* transform: translateY(-50%); */
+      background: rgba(0,0,0,0.6);
+      color: #fff;
+      border: none;
+      font-size: 2rem;
+      cursor: pointer;
+      border-radius: 50%;
+      height: 50px;
+      width: 50px;
+    
+    
+    }
+
+    .btn:hover { background: rgba(255,255,255,0.3); }
+
+    .prev { left: 10px; 
+    padding-left: 11px}
+     .next { right: 10px;
+     padding-left: 15px}
+
+    
+    .dots {
+      position: absolute;
+      bottom: 15px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 8px;
+    }
+
+    .dots button {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(255,255,255,0.5);
+      cursor: pointer;
+    }
+
+    .dots button.active { background: #fff; }
+    
 .space{
     width: 100%;
     height: 50px;
@@ -346,6 +347,7 @@ button:hover{
     display: flex;
     justify-content: space-evenly;
 }
+
 ul a{
     color: #dddddd;
     display: block;
@@ -374,6 +376,7 @@ ul{
     height: 60px;
     padding-top: 40px;
 }
+    .dots button.active { background: #fff; }
 .copyright{
     font-size: 0.8rem;
     display: flex;
@@ -385,6 +388,15 @@ ul{
     display: flex;
 justify-content: center;
 }
+    .dots button {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(255,255,255,0.5);
+      cursor: pointer;
+    }
+
 h4{
     margin-left: 19px;
 }
@@ -483,7 +495,15 @@ h4{
     .navbar {
         flex-direction: column;
         height: auto;
-        padding: 15px 10px;
+        padding: 15px 10px;    
+    .dots {
+      position: absolute;
+      bottom: 15px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 8px;
+    }
     }
     
     .nav-logo {
